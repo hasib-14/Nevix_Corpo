@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nevix Pharma — Bringing Hope to Life</title>
+<meta name="description" content="Nevix Pharma formulates clinically-informed wellness products, built on research, quality, and patient-first care.">
+
+<link rel="icon" href="assets/nevix-emblem.png" type="image/png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="nav" id="siteNav">
+  <div class="container">
+    <a href="#home" class="brand" aria-label="Nevix Pharma home">
+      <img src="assets/nevix-emblem.png" alt="Nevix Pharma emblem">
+      <span class="brand-word">
+        <b>Nevix Pharma</b>
+        <span>Bringing Hope to Life</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <div class="nav-item" id="productsNavItem">
+        <button class="products-trigger" id="productsTrigger" type="button" aria-expanded="false" aria-controls="productsDropdown">Products</button>
+        <div class="dropdown-panel" id="productsDropdown">
+          <a class="dropdown-link" href="#product-vitacore">Daily wellness</a>
+          <a class="dropdown-link" href="#product-collection">Complete care range</a>
+          <a class="dropdown-link" href="#product-clinicarx">Advanced clinical care</a>
+          <a class="dropdown-link" href="#product-multicare">MultiCare capsules</a>
+          <div class="dropdown-panel-foot"><a href="#products">View all products</a></div>
+        </div>
+      </div>
+      <a href="#affiliations">Affiliations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-ghost nav-cta">Get in touch</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== MOBILE DRAWER ===================== -->
+<div class="mobile-drawer" id="mobileDrawer">
+  <div class="mobile-drawer-top">
+    <a href="#home" class="brand">
+      <img src="assets/nevix-emblem.png" alt="">
+      <span class="brand-word"><b style="color:#eef3f5">Nevix Pharma</b></span>
+    </a>
+    <button class="mobile-drawer-close" id="drawerClose" aria-label="Close menu">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-links" aria-label="Mobile">
+    <div class="mobile-link-row"><a href="#home"><span>01</span>Home</a></div>
+    <div class="mobile-link-row"><a href="#about"><span>02</span>About</a></div>
+
+    <div class="mobile-link-row" id="mobileProductsRow">
+      <a href="#products"><span>03</span>Products</a>
+      <button class="mobile-accordion-toggle" id="mobileProductsToggle" aria-label="Show product list" aria-expanded="false" aria-controls="mobileProductsSubmenu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+    </div>
+    <div class="mobile-submenu" id="mobileProductsSubmenu">
+      <a href="#product-vitacore"><img src="assets/product-multivitamin.jpg" alt="">VitaCore Daily Multivitamin</a>
+      <a href="#product-collection"><img src="assets/product-capsule-range.jpg" alt="">Complete Care Collection</a>
+      <a href="#product-clinicarx"><img src="assets/product-clinical-caps.jpg" alt="">ClinicaRx Advanced Capsules</a>
+      <a href="#product-multicare"><img src="assets/product-classic-bottle.jpg" alt="">Nevix MultiCare Capsules</a>
+    </div>
+
+    <div class="mobile-link-row"><a href="#affiliations"><span>04</span>Affiliations</a></div>
+    <div class="mobile-link-row"><a href="#contact"><span>05</span>Contact</a></div>
+  </nav>
+  <a href="#contact" class="btn btn-primary">Get in touch</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="hero-noise"></div>
+
+  <div class="molecule-field" aria-hidden="true">
+    <svg class="m1" viewBox="0 0 200 200"><line class="m-line" x1="20" y1="30" x2="90" y2="70"/><line class="m-line" x1="90" y1="70" x2="160" y2="40"/><line class="m-line" x1="90" y1="70" x2="100" y2="150"/><line class="m-line" x1="100" y1="150" x2="170" y2="170"/><circle class="m-dot" cx="20" cy="30" r="5"/><circle class="m-dot" cx="90" cy="70" r="6"/><circle class="m-dot" cx="160" cy="40" r="5"/><circle class="m-dot" cx="100" cy="150" r="5"/><circle class="m-dot" cx="170" cy="170" r="5"/></svg>
+    <svg class="m2" viewBox="0 0 200 200"><line class="m-line" x1="30" y1="150" x2="100" y2="100"/><line class="m-line" x1="100" y1="100" x2="90" y2="30"/><line class="m-line" x1="100" y1="100" x2="170" y2="120"/><circle class="m-dot" cx="30" cy="150" r="5"/><circle class="m-dot" cx="100" cy="100" r="6"/><circle class="m-dot" cx="90" cy="30" r="5"/><circle class="m-dot" cx="170" cy="120" r="5"/></svg>
+    <svg class="m3" viewBox="0 0 200 200"><line class="m-line" x1="40" y1="40" x2="110" y2="60"/><line class="m-line" x1="110" y1="60" x2="160" y2="20"/><line class="m-line" x1="110" y1="60" x2="130" y2="140"/><line class="m-line" x1="130" y1="140" x2="60" y2="170"/><circle class="m-dot" cx="40" cy="40" r="5"/><circle class="m-dot" cx="110" cy="60" r="6"/><circle class="m-dot" cx="160" cy="20" r="5"/><circle class="m-dot" cx="130" cy="140" r="5"/><circle class="m-dot" cx="60" cy="170" r="5"/></svg>
+    <svg class="m4" viewBox="0 0 200 200"><line class="m-line" x1="50" y1="20" x2="60" y2="100"/><line class="m-line" x1="60" y1="100" x2="140" y2="90"/><line class="m-line" x1="60" y1="100" x2="30" y2="170"/><circle class="m-dot" cx="50" cy="20" r="5"/><circle class="m-dot" cx="60" cy="100" r="6"/><circle class="m-dot" cx="140" cy="90" r="5"/><circle class="m-dot" cx="30" cy="170" r="5"/></svg>
+  </div>
+
+  <div class="hero-showcase" aria-label="Nevix Pharma product and care slideshow">
+    <div class="showcase-frame">
+      <div class="showcase-slide slide-product"><img src="assets/product-classic-bottle.jpg" alt="Nevix MultiCare supplement bottle"><p class="slide-slogan">Bringing <em>hope</em> to life.</p></div>
+      <div class="showcase-slide slide-doctor"><img src="assets/hero-doctor.jpg" alt="Healthcare professional"><p class="slide-slogan">Bringing <em>hope</em> to life.</p></div>
+      <div class="showcase-caption"><span>Nevix Pharma</span><div class="showcase-dots"><i></i><i></i></div></div>
+    </div>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+
+  <div class="container hero-grid">
+    <div class="hero-inner">
+      <span class="eyebrow on-dark">◆ Clinically-informed wellness</span>
+      <p class="lead">Nevix Pharma formulates everyday wellness products with the rigor of a research lab and the care of a neighborhood pharmacist — so every capsule earns its place in your routine.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Explore products</a>
+        <a href="#about" class="btn btn-ghost">Learn about us</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>12+</b><span>Years in research</span></div>
+        <div><b>40+</b><span>Formulations shipped</span></div>
+        <div><b>GMP</b><span>Aligned facilities</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="scroll-cue"><span>Scroll</span><span class="stick"></span></div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="about section-pad" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">◆ About Nevix</span>
+      <h2>Formulation is a promise we keep in writing.</h2>
+      <p>Founded on the belief that wellness products should be as trustworthy as they are effective, Nevix Pharma pairs pharmaceutical-grade discipline with genuinely useful, everyday formulations — no gimmicks, no filler.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>Every Nevix formulation begins in the lab, not the marketing brief. Our team works from published research and pharmacopoeial standards, refining each blend across multiple batches before it ever reaches a shelf. We publish our sourcing and manufacturing standards because we believe trust is built in the details people rarely check.</p>
+        <p>What guides us hasn't changed since our first capsule left the production line: make something you'd hand to your own family, and stand behind it in writing.</p>
+      </div>
+      <div class="about-panel reveal">
+        <span class="eyebrow on-dark tag">◆ Our commitment</span>
+        <blockquote>"Bringing hope to life means a formulation people can actually rely on — batch after batch, year after year."</blockquote>
+        <cite>— Nevix Pharma, Research &amp; Formulation Office</cite>
+      </div>
+    </div>
+
+    <div class="pillars reveal-stagger">
+      <div class="pillar reveal" style="--i:0">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6M10 2v6.2a3 3 0 0 1-.6 1.8L4.8 17a2 2 0 0 0 1.6 3.2h11.2a2 2 0 0 0 1.6-3.2l-4.6-7a3 3 0 0 1-.6-1.8V2"/></svg>
+        </div>
+        <h3>Research-led formulation</h3>
+        <p>Each product is built from published research and refined through iterative batch testing before release.</p>
+      </div>
+      <div class="pillar reveal" style="--i:1">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4M12 3l7 4v5c0 4.4-3 8.4-7 9-4-.6-7-4.6-7-9V7l7-4z"/></svg>
+        </div>
+        <h3>Rigorous quality control</h3>
+        <p>Every batch is tested for purity and potency, with full traceability from raw material to finished capsule.</p>
+      </div>
+      <div class="pillar reveal" style="--i:2">
+        <div class="ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8.5c0 4.6-4.4 8.2-8 11-3.6-2.8-8-6.4-8-11a4.5 4.5 0 0 1 8-2.8 4.5 4.5 0 0 1 8 2.8z"/></svg>
+        </div>
+        <h3>Patient-first care</h3>
+        <p>We write plain-language guidance and encourage every customer to loop in their healthcare provider.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRODUCTS ===================== -->
+<section class="products section-pad" id="products">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">◆ Our range</span>
+      <h2>Four formulations, one standard of care.</h2>
+      <p>A focused range rather than an overwhelming catalog — each product formulated for a clear, everyday purpose.</p>
+    </div>
+
+    <div class="product-list">
+
+      <article class="product-card reveal" id="product-vitacore">
+        <div class="product-media">
+          <span class="product-index">RX / 01</span>
+          <img src="assets/product-multivitamin.jpg" alt="Amber bottle of VitaCore multivitamin capsules spilled beside supplement bottles">
+        </div>
+        <div class="product-body">
+          <h3>VitaCore Daily Multivitamin</h3>
+          <p class="desc">A broad-spectrum blend of essential vitamins and minerals formulated to support everyday energy, immune function, and general well-being — taken once a day, alongside a balanced diet.</p>
+          <div class="spec-row">
+            <span class="spec-tag">Once daily</span>
+            <span class="spec-tag">30 capsules</span>
+            <span class="spec-tag">Non-GMO</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card rev reveal" id="product-collection">
+        <div class="product-media">
+          <span class="product-index">RX / 02</span>
+          <img src="assets/product-capsule-range.jpg" alt="Full collection of Nevix bottles and blister packs arranged together">
+        </div>
+        <div class="product-body">
+          <h3>Nevix Complete Care Collection</h3>
+          <p class="desc">Our full family of daily and targeted formulations — from immune blends to joint and heart support — packaged consistently so every refill looks and feels familiar.</p>
+          <div class="spec-row">
+            <span class="spec-tag">Full range</span>
+            <span class="spec-tag">Blister &amp; bottle</span>
+            <span class="spec-tag">Lab tested</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal" id="product-clinicarx">
+        <div class="product-media">
+          <span class="product-index">RX / 03</span>
+          <img src="assets/product-clinical-caps.jpg" alt="ClinicaRx capsules on a clinical countertop in a blue-toned clinic setting">
+        </div>
+        <div class="product-body">
+          <h3>ClinicaRx Advanced Capsules</h3>
+          <p class="desc">A precision-formulated capsule developed under strict manufacturing protocols, intended for targeted daily support as advised by your healthcare professional.</p>
+          <div class="spec-row">
+            <span class="spec-tag">Clinically developed</span>
+            <span class="spec-tag">Twice daily</span>
+            <span class="spec-tag">Physician recommended</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card rev reveal" id="product-multicare">
+        <div class="product-media">
+          <span class="product-index">RX / 04</span>
+          <img src="assets/product-classic-bottle.jpg" alt="Classic Nevix MultiCare bottle spilling red, white, and gold capsules">
+        </div>
+        <div class="product-body">
+          <h3>Nevix MultiCare Capsules</h3>
+          <p class="desc">Our trusted, everyday formulation — combining time-tested ingredients in an easy-to-take capsule, held to the same quality standard batch after batch.</p>
+          <div class="spec-row">
+            <span class="spec-tag">Everyday use</span>
+            <span class="spec-tag">60 capsules</span>
+            <span class="spec-tag">Quality assured</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="products-note reveal">Product imagery is representative. Formulations are general wellness supplements and are not intended to diagnose, treat, cure, or prevent any disease — always consult a healthcare professional before starting a new supplement.</p>
+  </div>
+</section>
+
+<!-- ===================== AFFILIATIONS ===================== -->
+<section class="affiliations section-pad" id="affiliations">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow on-dark">◆ Affiliations</span>
+      <h2>Held to standards bigger than us.</h2>
+      <p>Nevix Pharma operates within a network of manufacturing, research, and healthcare partnerships that keep us accountable.</p>
+    </div>
+
+    <div class="affil-grid reveal-stagger">
+      <div class="affil-card reveal" style="--i:0">
+        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4M12 3l7 4v5c0 4.4-3 8.4-7 9-4-.6-7-4.6-7-9V7l7-4z"/></svg></div>
+        <h4>GMP-aligned manufacturing</h4>
+        <p>Production follows Good Manufacturing Practice principles at every facility we work with.</p>
+      </div>
+      <div class="affil-card reveal" style="--i:1">
+        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h4>ISO quality standards</h4>
+        <p>Internal quality systems are benchmarked against internationally recognized ISO frameworks.</p>
+      </div>
+      <div class="affil-card reveal" style="--i:2">
+        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+        <h4>Global research network</h4>
+        <p>We collaborate with independent formulation scientists across multiple regions.</p>
+      </div>
+      <div class="affil-card reveal" style="--i:3">
+        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg></div>
+        <h4>Healthcare partner network</h4>
+        <p>Pharmacists and clinicians consult on labeling clarity and everyday usability.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="contact section-pad" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">◆ Contact</span>
+      <h2>Talk to Nevix Pharma.</h2>
+      <p>Questions about a product, a partnership, or press — our team typically replies within one business day.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-side reveal">
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg></div>
+            <div><h4>Email</h4><p>hello@nevixpharma.com</p></div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .6 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.5 2.9.6a2 2 0 0 1 1.8 2.1z"/></svg></div>
+            <div><h4>Phone</h4><p>+1 (555) 019-2044</p></div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h4>Studio &amp; labs</h4><p>400 Meridian Way, Suite 210<br>Cedar Grove, NJ 07009</p></div>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="#" aria-label="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4.5a2.5 2.5 0 0 1 5 0V17M12 10v7"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="X"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/hasibhasanhh1@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Nevix Pharma website enquiry">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off">
+        <div class="form-row two">
+          <div class="field">
+            <label for="fname">Full name</label>
+            <input type="text" id="fname" name="name" placeholder="Jordan Lee" required>
+          </div>
+          <div class="field">
+            <label for="femail">Email address</label>
+            <input type="email" id="femail" name="email" placeholder="you@email.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="fsubject">Subject</label>
+          <select id="fsubject" name="subject">
+            <option>Product question</option>
+            <option>Partnership enquiry</option>
+            <option>Press &amp; media</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fmessage">Message</label>
+          <textarea id="fmessage" name="message" placeholder="How can we help?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <div class="form-success" id="formSuccess">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          Thanks — your message has been noted. We'll be in touch soon.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <img src="assets/nevix-emblem.png" alt="Nevix Pharma emblem">
+          <span class="brand-word"><b>Nevix Pharma</b></span>
+        </a>
+        <p>Clinically-informed wellness formulations, made with research-first discipline and a patient-first standard of care.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#affiliations">Affiliations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#contact">Careers</a></li>
+          <li><a href="#contact">Press</a></li>
+          <li><a href="#contact">Quality standards</a></li>
+          <li><a href="#contact">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Follow Nevix Pharma">
+      <span>Follow our work</span>
+      <div class="social-row social-row-footer">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Nevix Pharma on LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4.5a2.5 2.5 0 0 1 5 0V17M12 10v7"/></svg><span>LinkedIn</span></a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Nevix Pharma on Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><span>Instagram</span></a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Nevix Pharma on X"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4l16 16M20 4L4 20"/></svg><span>X / Twitter</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Nevix Pharma. All rights reserved.</span>
+      <span>Formulated with care. Verified with rigor.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
